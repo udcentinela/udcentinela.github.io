@@ -1,6 +1,6 @@
 {
   "season": "Temporada 2026/2027",
-  "updated": "2026-12-05T00:49:21Z",
+  "updated": "2026-12-05T17:52:56Z",
   "teams": [
     {
       "id": "atletico-perdoma-b",
@@ -2138,9 +2138,9 @@
       "away": "C.D. Portezuelo Tegueste A",
       "homeLogo": "/assets/img/teams/cd-juventud-interian.webp",
       "awayLogo": "/assets/img/teams/portezuelo.webp",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "upcoming",
+      "homeScore": 0,
+      "awayScore": 1,
+      "status": "finished",
       "events": []
     },
     {
@@ -4668,13 +4668,13 @@
       "team": "C.D. Juventud Interián",
       "shortName": "Interián",
       "logo": "/assets/img/teams/cd-juventud-interian.webp",
-      "played": 12,
+      "played": 13,
       "won": 9,
       "drawn": 1,
-      "lost": 2,
+      "lost": 3,
       "goalsFor": 35,
-      "goalsAgainst": 9,
-      "goalDifference": 26,
+      "goalsAgainst": 10,
+      "goalDifference": 25,
       "points": 28
     },
     {
@@ -4708,8 +4708,23 @@
       "points": 25
     },
     {
-      "id": "atletico-perdoma-b",
+      "id": "portezuelo",
       "position": 5,
+      "team": "C.D. Portezuelo Tegueste A",
+      "shortName": "Portezuelo A",
+      "logo": "/assets/img/teams/portezuelo.webp",
+      "played": 12,
+      "won": 7,
+      "drawn": 3,
+      "lost": 2,
+      "goalsFor": 46,
+      "goalsAgainst": 10,
+      "goalDifference": 36,
+      "points": 24
+    },
+    {
+      "id": "atletico-perdoma-b",
+      "position": 6,
       "team": "Atlético Perdoma B",
       "shortName": "Perdoma B",
       "logo": "/assets/img/teams/atletico-perdoma-b.webp",
@@ -4724,7 +4739,7 @@
     },
     {
       "id": "cd-juventud-silense",
-      "position": 6,
+      "position": 7,
       "team": "C.D. Juventud Silense",
       "shortName": "Silense",
       "logo": "/assets/img/teams/cd-juventud-silense.webp",
@@ -4736,21 +4751,6 @@
       "goalsAgainst": 15,
       "goalDifference": 15,
       "points": 22
-    },
-    {
-      "id": "portezuelo",
-      "position": 7,
-      "team": "C.D. Portezuelo Tegueste A",
-      "shortName": "Portezuelo A",
-      "logo": "/assets/img/teams/portezuelo.webp",
-      "played": 11,
-      "won": 6,
-      "drawn": 3,
-      "lost": 2,
-      "goalsFor": 45,
-      "goalsAgainst": 10,
-      "goalDifference": 35,
-      "points": 21
     },
     {
       "id": "ud-centinela",
