@@ -1,6 +1,6 @@
 {
   "season": "Temporada 2026/2027",
-  "updated": "2026-12-05T23:57:07Z",
+  "updated": "2026-12-06T17:46:09Z",
   "teams": [
     {
       "id": "atletico-perdoma-b",
@@ -2177,7 +2177,20 @@
       "homeScore": 2,
       "awayScore": 1,
       "status": "finished",
-      "events": []
+      "events": [
+        {
+          "type": "goal",
+          "minute": 29,
+          "scorerId": "joel",
+          "assistId": null
+        },
+        {
+          "type": "goal",
+          "minute": 85,
+          "scorerId": "jordan",
+          "assistId": null
+        }
+      ]
     },
     {
       "id": "j13-m8",
@@ -2192,9 +2205,9 @@
       "away": "U.D. Tacoronte",
       "homeLogo": "/assets/img/teams/cd-once-piratas.webp",
       "awayLogo": "/assets/img/teams/ud-tacoronte.webp",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "upcoming",
+      "homeScore": 5,
+      "awayScore": 4,
+      "status": "finished",
       "events": []
     },
     {
@@ -4813,8 +4826,23 @@
       "points": 14
     },
     {
-      "id": "cd-buenavista",
+      "id": "cd-once-piratas",
       "position": 12,
+      "team": "C.D. Once Piratas",
+      "shortName": "Once Piratas",
+      "logo": "/assets/img/teams/cd-once-piratas.webp",
+      "played": 13,
+      "won": 3,
+      "drawn": 2,
+      "lost": 8,
+      "goalsFor": 15,
+      "goalsAgainst": 50,
+      "goalDifference": -35,
+      "points": 11
+    },
+    {
+      "id": "cd-buenavista",
+      "position": 13,
       "team": "C.D. Buenavista",
       "shortName": "Buenavista",
       "logo": "/assets/img/teams/cd-buenavista.webp",
@@ -4829,7 +4857,7 @@
     },
     {
       "id": "afb-tegueste",
-      "position": 13,
+      "position": 14,
       "team": "C.D. AFB Tegueste",
       "shortName": "AFB Tegueste",
       "logo": "/assets/img/teams/afb-tegueste.webp",
@@ -4840,21 +4868,6 @@
       "goalsFor": 8,
       "goalsAgainst": 37,
       "goalDifference": -29,
-      "points": 8
-    },
-    {
-      "id": "cd-once-piratas",
-      "position": 14,
-      "team": "C.D. Once Piratas",
-      "shortName": "Once Piratas",
-      "logo": "/assets/img/teams/cd-once-piratas.webp",
-      "played": 12,
-      "won": 2,
-      "drawn": 2,
-      "lost": 8,
-      "goalsFor": 10,
-      "goalsAgainst": 46,
-      "goalDifference": -36,
       "points": 8
     },
     {
@@ -4878,13 +4891,13 @@
       "team": "U.D. Tacoronte",
       "shortName": "UD Tacoronte",
       "logo": "/assets/img/teams/ud-tacoronte.webp",
-      "played": 12,
+      "played": 13,
       "won": 1,
       "drawn": 0,
-      "lost": 11,
-      "goalsFor": 7,
-      "goalsAgainst": 58,
-      "goalDifference": -51,
+      "lost": 12,
+      "goalsFor": 11,
+      "goalsAgainst": 63,
+      "goalDifference": -52,
       "points": 3
     }
   ]
