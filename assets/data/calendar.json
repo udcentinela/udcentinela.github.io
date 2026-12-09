@@ -1,6 +1,6 @@
 {
   "season": "Temporada 2026/2027",
-  "updated": "2026-12-09T04:27:31Z",
+  "updated": "2026-12-09T22:57:45Z",
   "teams": [
     {
       "id": "atletico-perdoma-b",
@@ -2286,8 +2286,8 @@
       "id": "j14-m5",
       "round": "Jornada 14",
       "roundNumber": 14,
-      "date": "12/12/2026",
-      "time": "19:00",
+      "date": "11/12/2026",
+      "time": "21:00",
       "venue": "LA PERDOMA (CA)",
       "homeId": "atletico-perdoma-b",
       "awayId": "cd-juventud-interian",
@@ -2305,7 +2305,7 @@
       "round": "Jornada 14",
       "roundNumber": 14,
       "date": "12/12/2026",
-      "time": "19:30",
+      "time": "17:00",
       "venue": "AVENCIO HDEZ. (CA)",
       "homeId": "ud-tacoronte",
       "awayId": "cd-san-jeronimo",
