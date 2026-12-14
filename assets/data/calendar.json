@@ -1,6 +1,6 @@
 {
   "season": "Temporada 2026/2027",
-  "updated": "2026-12-13T01:03:06Z",
+  "updated": "2026-12-14T00:43:45Z",
   "teams": [
     {
       "id": "atletico-perdoma-b",
@@ -2262,7 +2262,26 @@
       "homeScore": 4,
       "awayScore": 3,
       "status": "finished",
-      "events": []
+      "events": [
+        {
+          "type": "goal",
+          "minute": 29,
+          "scorerId": "joel",
+          "assistId": null
+        },
+        {
+          "type": "goal",
+          "minute": 31,
+          "scorerId": "sebastian",
+          "assistId": null
+        },
+        {
+          "type": "goal",
+          "minute": 62,
+          "scorerId": "iriome",
+          "assistId": null
+        }
+      ]
     },
     {
       "id": "j14-m4",
