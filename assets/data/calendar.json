@@ -1,6 +1,6 @@
 {
   "season": "Temporada 2026/2027",
-  "updated": "2026-12-15T04:16:57Z",
+  "updated": "2026-12-16T03:20:47Z",
   "teams": [
     {
       "id": "atletico-perdoma-b",
@@ -653,7 +653,7 @@
       "round": "Jornada 4",
       "roundNumber": 4,
       "date": "15/12/2026",
-      "time": "21:00",
+      "time": "00:00",
       "venue": "BCO. LAS LAJAS (CA)",
       "homeId": "tacoronte-cf",
       "awayId": "portezuelo",
@@ -2066,9 +2066,9 @@
       "away": "VLM F.C. (Vistalmon)",
       "homeLogo": "/assets/img/teams/ud-matanza.webp",
       "awayLogo": "/assets/img/teams/vlm-fc.webp",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "upcoming",
+      "homeScore": 3,
+      "awayScore": 2,
+      "status": "finished",
       "events": []
     },
     {
@@ -4710,8 +4710,23 @@
       "points": 32
     },
     {
-      "id": "cd-juventud-silense",
+      "id": "ud-matanza",
       "position": 3,
+      "team": "U.D. Matanza",
+      "shortName": "La Matanza",
+      "logo": "/assets/img/teams/ud-matanza.webp",
+      "played": 14,
+      "won": 10,
+      "drawn": 1,
+      "lost": 3,
+      "goalsFor": 35,
+      "goalsAgainst": 21,
+      "goalDifference": 14,
+      "points": 31
+    },
+    {
+      "id": "cd-juventud-silense",
+      "position": 4,
       "team": "C.D. Juventud Silense",
       "shortName": "Silense",
       "logo": "/assets/img/teams/cd-juventud-silense.webp",
@@ -4725,33 +4740,18 @@
       "points": 28
     },
     {
-      "id": "ud-matanza",
-      "position": 4,
-      "team": "U.D. Matanza",
-      "shortName": "La Matanza",
-      "logo": "/assets/img/teams/ud-matanza.webp",
-      "played": 13,
-      "won": 9,
-      "drawn": 1,
-      "lost": 3,
-      "goalsFor": 32,
-      "goalsAgainst": 19,
-      "goalDifference": 13,
-      "points": 28
-    },
-    {
       "id": "vlm-fc",
       "position": 5,
       "team": "VLM F.C. (Vistalmon)",
       "shortName": "VLM FC",
       "logo": "/assets/img/teams/vlm-fc.webp",
-      "played": 13,
+      "played": 14,
       "won": 7,
       "drawn": 4,
-      "lost": 2,
-      "goalsFor": 31,
-      "goalsAgainst": 14,
-      "goalDifference": 17,
+      "lost": 3,
+      "goalsFor": 33,
+      "goalsAgainst": 17,
+      "goalDifference": 16,
       "points": 25
     },
     {
