@@ -1,6 +1,6 @@
 {
   "season": "Temporada 2026/2027",
-  "updated": "2026-12-19T14:56:40Z",
+  "updated": "2026-12-19T19:03:30Z",
   "teams": [
     {
       "id": "atletico-perdoma-b",
@@ -100,18 +100,18 @@
     }
   ],
   "nextMatch": {
-    "id": "j15-m8",
-    "round": "Jornada 15",
-    "roundNumber": 15,
-    "date": "19/12/2026",
-    "time": "18:30",
+    "id": "j16-m8",
+    "round": "Jornada 16",
+    "roundNumber": 16,
+    "date": "09/01/2027",
+    "time": "21:00",
     "venue": "EL MOLINO (CA)",
     "homeId": "ud-centinela",
-    "awayId": "rcd-gara",
+    "awayId": "portezuelo",
     "home": "UD Centinela",
-    "away": "R.C.D. Gara",
+    "away": "C.D. Portezuelo Tegueste A",
     "homeLogo": "/assets/img/escudo-centinela.webp",
-    "awayLogo": "/assets/img/teams/rcd-gara.webp",
+    "awayLogo": "/assets/img/teams/portezuelo.webp",
     "homeScore": null,
     "awayScore": null,
     "status": "upcoming",
@@ -2458,9 +2458,9 @@
       "away": "Atlético Perdoma B",
       "homeLogo": "/assets/img/teams/afb-tegueste.webp",
       "awayLogo": "/assets/img/teams/atletico-perdoma-b.webp",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "upcoming",
+      "homeScore": 5,
+      "awayScore": 4,
+      "status": "finished",
       "events": []
     },
     {
@@ -2494,9 +2494,9 @@
       "away": "U.D. Tacoronte",
       "homeLogo": "/assets/img/teams/cd-juventud-silense.webp",
       "awayLogo": "/assets/img/teams/ud-tacoronte.webp",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "upcoming",
+      "homeScore": 3,
+      "awayScore": 0,
+      "status": "finished",
       "events": []
     },
     {
@@ -2512,9 +2512,9 @@
       "away": "R.C.D. Gara",
       "homeLogo": "/assets/img/escudo-centinela.webp",
       "awayLogo": "/assets/img/teams/rcd-gara.webp",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "upcoming",
+      "homeScore": 0,
+      "awayScore": 1,
+      "status": "finished",
       "events": []
     },
     {
@@ -4685,14 +4685,14 @@
       "team": "R.C.D. Gara",
       "shortName": "Gara",
       "logo": "/assets/img/teams/rcd-gara.webp",
-      "played": 14,
-      "won": 13,
+      "played": 15,
+      "won": 14,
       "drawn": 1,
       "lost": 0,
-      "goalsFor": 60,
+      "goalsFor": 61,
       "goalsAgainst": 11,
-      "goalDifference": 49,
-      "points": 40
+      "goalDifference": 50,
+      "points": 43
     },
     {
       "id": "cd-juventud-interian",
@@ -4710,8 +4710,23 @@
       "points": 35
     },
     {
-      "id": "ud-matanza",
+      "id": "cd-juventud-silense",
       "position": 3,
+      "team": "C.D. Juventud Silense",
+      "shortName": "Silense",
+      "logo": "/assets/img/teams/cd-juventud-silense.webp",
+      "played": 15,
+      "won": 10,
+      "drawn": 1,
+      "lost": 4,
+      "goalsFor": 40,
+      "goalsAgainst": 17,
+      "goalDifference": 23,
+      "points": 31
+    },
+    {
+      "id": "ud-matanza",
+      "position": 4,
       "team": "U.D. Matanza",
       "shortName": "La Matanza",
       "logo": "/assets/img/teams/ud-matanza.webp",
@@ -4723,21 +4738,6 @@
       "goalsAgainst": 21,
       "goalDifference": 14,
       "points": 31
-    },
-    {
-      "id": "cd-juventud-silense",
-      "position": 4,
-      "team": "C.D. Juventud Silense",
-      "shortName": "Silense",
-      "logo": "/assets/img/teams/cd-juventud-silense.webp",
-      "played": 14,
-      "won": 9,
-      "drawn": 1,
-      "lost": 4,
-      "goalsFor": 37,
-      "goalsAgainst": 17,
-      "goalDifference": 20,
-      "points": 28
     },
     {
       "id": "vlm-fc",
@@ -4775,13 +4775,13 @@
       "team": "Atlético Perdoma B",
       "shortName": "Perdoma B",
       "logo": "/assets/img/teams/atletico-perdoma-b.webp",
-      "played": 14,
+      "played": 15,
       "won": 7,
       "drawn": 3,
-      "lost": 4,
-      "goalsFor": 29,
-      "goalsAgainst": 29,
-      "goalDifference": 0,
+      "lost": 5,
+      "goalsFor": 33,
+      "goalsAgainst": 34,
+      "goalDifference": -1,
       "points": 24
     },
     {
@@ -4790,13 +4790,13 @@
       "team": "UD Centinela",
       "shortName": "Centinela",
       "logo": "/assets/img/escudo-centinela.webp",
-      "played": 14,
+      "played": 15,
       "won": 7,
       "drawn": 2,
-      "lost": 5,
+      "lost": 6,
       "goalsFor": 42,
-      "goalsAgainst": 16,
-      "goalDifference": 26,
+      "goalsAgainst": 17,
+      "goalDifference": 25,
       "points": 23
     },
     {
@@ -4880,14 +4880,14 @@
       "team": "C.D. AFB Tegueste",
       "shortName": "AFB Tegueste",
       "logo": "/assets/img/teams/afb-tegueste.webp",
-      "played": 14,
-      "won": 2,
+      "played": 15,
+      "won": 3,
       "drawn": 2,
       "lost": 10,
-      "goalsFor": 8,
-      "goalsAgainst": 39,
-      "goalDifference": -31,
-      "points": 8
+      "goalsFor": 13,
+      "goalsAgainst": 43,
+      "goalDifference": -30,
+      "points": 11
     },
     {
       "id": "sd-ravelo-b",
@@ -4910,13 +4910,13 @@
       "team": "U.D. Tacoronte",
       "shortName": "UD Tacoronte",
       "logo": "/assets/img/teams/ud-tacoronte.webp",
-      "played": 14,
+      "played": 15,
       "won": 1,
       "drawn": 0,
-      "lost": 13,
+      "lost": 14,
       "goalsFor": 13,
-      "goalsAgainst": 71,
-      "goalDifference": -58,
+      "goalsAgainst": 74,
+      "goalDifference": -61,
       "points": 3
     }
   ]
