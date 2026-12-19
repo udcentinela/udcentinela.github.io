@@ -1,6 +1,6 @@
 {
   "season": "Temporada 2026/2027",
-  "updated": "2026-12-18T23:44:29Z",
+  "updated": "2026-12-19T02:44:23Z",
   "teams": [
     {
       "id": "atletico-perdoma-b",
@@ -2422,7 +2422,7 @@
       "away": "C.D. Portezuelo Tegueste A",
       "homeLogo": "/assets/img/teams/cd-san-diego.webp",
       "awayLogo": "/assets/img/teams/portezuelo.webp",
-      "homeScore": 0,
+      "homeScore": 1,
       "awayScore": 4,
       "status": "finished",
       "events": []
@@ -4765,8 +4765,8 @@
       "drawn": 3,
       "lost": 3,
       "goalsFor": 52,
-      "goalsAgainst": 12,
-      "goalDifference": 40,
+      "goalsAgainst": 13,
+      "goalDifference": 39,
       "points": 27
     },
     {
@@ -4839,9 +4839,9 @@
       "won": 4,
       "drawn": 2,
       "lost": 9,
-      "goalsFor": 21,
+      "goalsFor": 22,
       "goalsAgainst": 29,
-      "goalDifference": -8,
+      "goalDifference": -7,
       "points": 14
     },
     {
