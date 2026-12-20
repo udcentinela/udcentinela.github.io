@@ -1,6 +1,6 @@
 {
   "season": "Temporada 2026/2027",
-  "updated": "2026-12-20T01:08:19Z",
+  "updated": "2026-12-20T15:11:10Z",
   "teams": [
     {
       "id": "atletico-perdoma-b",
@@ -2515,7 +2515,26 @@
       "homeScore": 2,
       "awayScore": 2,
       "status": "finished",
-      "events": []
+      "events": [
+        {
+          "type": "goal",
+          "minute": 63,
+          "scorerId": "nauzet",
+          "assistId": null
+        },
+        {
+          "type": "goal",
+          "minute": 85,
+          "scorerId": "angel",
+          "assistId": null
+        },
+        {
+          "type": "goal",
+          "minute": 14,
+          "scorerId": "aday",
+          "assistId": null
+        }
+      ]
     },
     {
       "id": "j16-m1",
