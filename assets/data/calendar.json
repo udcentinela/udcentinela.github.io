@@ -1,6 +1,6 @@
 {
   "season": "Temporada 2026/2027",
-  "updated": "2026-12-22T15:26:38Z",
+  "updated": "2026-12-22T21:11:28Z",
   "teams": [
     {
       "id": "atletico-perdoma-b",
@@ -653,7 +653,7 @@
       "round": "Jornada 4",
       "roundNumber": 4,
       "date": "15/12/2026",
-      "time": "00:00",
+      "time": "21:00",
       "venue": "BCO. LAS LAJAS (CA)",
       "homeId": "tacoronte-cf",
       "awayId": "portezuelo",
