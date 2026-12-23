@@ -1,6 +1,6 @@
 {
   "season": "Temporada 2026/2027",
-  "updated": "2026-12-22T21:11:28Z",
+  "updated": "2026-12-23T01:53:39Z",
   "teams": [
     {
       "id": "atletico-perdoma-b",
@@ -652,7 +652,7 @@
       "id": "j4-m4",
       "round": "Jornada 4",
       "roundNumber": 4,
-      "date": "15/12/2026",
+      "date": "22/12/2026",
       "time": "21:00",
       "venue": "BCO. LAS LAJAS (CA)",
       "homeId": "tacoronte-cf",
@@ -661,9 +661,9 @@
       "away": "C.D. Portezuelo Tegueste A",
       "homeLogo": "/assets/img/teams/tacoronte-cf.webp",
       "awayLogo": "/assets/img/teams/portezuelo.webp",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "upcoming",
+      "homeScore": 1,
+      "awayScore": 4,
+      "status": "finished",
       "events": []
     },
     {
@@ -4759,8 +4759,23 @@
       "points": 31
     },
     {
-      "id": "vlm-fc",
+      "id": "portezuelo",
       "position": 5,
+      "team": "C.D. Portezuelo Tegueste A",
+      "shortName": "Portezuelo A",
+      "logo": "/assets/img/teams/portezuelo.webp",
+      "played": 15,
+      "won": 9,
+      "drawn": 3,
+      "lost": 3,
+      "goalsFor": 56,
+      "goalsAgainst": 14,
+      "goalDifference": 42,
+      "points": 30
+    },
+    {
+      "id": "vlm-fc",
+      "position": 6,
       "team": "VLM F.C. (Vistalmon)",
       "shortName": "VLM FC",
       "logo": "/assets/img/teams/vlm-fc.webp",
@@ -4772,21 +4787,6 @@
       "goalsAgainst": 18,
       "goalDifference": 18,
       "points": 28
-    },
-    {
-      "id": "portezuelo",
-      "position": 6,
-      "team": "C.D. Portezuelo Tegueste A",
-      "shortName": "Portezuelo A",
-      "logo": "/assets/img/teams/portezuelo.webp",
-      "played": 14,
-      "won": 8,
-      "drawn": 3,
-      "lost": 3,
-      "goalsFor": 52,
-      "goalsAgainst": 13,
-      "goalDifference": 39,
-      "points": 27
     },
     {
       "id": "ud-centinela",
@@ -4839,13 +4839,13 @@
       "team": "Tacoronte C.F.",
       "shortName": "Tacoronte CF",
       "logo": "/assets/img/teams/tacoronte-cf.webp",
-      "played": 14,
+      "played": 15,
       "won": 5,
       "drawn": 3,
-      "lost": 6,
-      "goalsFor": 32,
-      "goalsAgainst": 28,
-      "goalDifference": 4,
+      "lost": 7,
+      "goalsFor": 33,
+      "goalsAgainst": 32,
+      "goalDifference": 1,
       "points": 18
     },
     {
